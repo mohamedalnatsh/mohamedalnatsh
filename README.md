@@ -117,6 +117,7 @@ Sites built to be rebranded and handed to a client: change the name, the colours
 | [`portfolio`](https://github.com/mohamedalnatsh/portfolio) | Developers and freelancers | Bilingual personal site with a working contact form |
 | [`OptiCore`](https://github.com/mohamedalnatsh/OptiCore) | Studios and agencies | Seven-page bilingual agency site |
 | [`arabic-foundation-quiz`](https://github.com/mohamedalnatsh/arabic-foundation-quiz) | Teachers and tutors | Question bank with reveal, filters and saved progress |
+| [`Sabaho-Caffe`](https://github.com/mohamedalnatsh/Sabaho-Caffe) | Cafes and coffee shops | His own fictional cafe brand, built as a practice project: a cafe site ready to rebrand |
 
 ## GitHub activity
 
