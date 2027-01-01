@@ -85,17 +85,39 @@ A free study-materials platform for Palestinian Tawjihi students, organised by g
 
 ## Selected projects
 
+Best first: the flagship, then the work that shows the most engineering, then the rest.
+
 | Project | What it is | Stack |
 | :--- | :--- | :--- |
 | **Sawaed** | Free Tawjihi study-materials platform for Palestinian students (private team repository) | React, Vite PWA, Firebase, Cloudflare |
-| [`Mafia_Game`](https://github.com/mohamedalnatsh/Mafia_Game) | Pass-and-play Mafia game with 20 roles, installable and offline | HTML, CSS, JavaScript |
+| [`crud-js`](https://github.com/mohamedalnatsh/crud-js) | **Daftari**: offline inventory and point-of-sale for small shops, with sales, stock checks, reports, CSV and JSON backup | HTML, CSS, JavaScript, service worker |
+| [`CarCo-Cars-`](https://github.com/mohamedalnatsh/CarCo-Cars-) | Dealership site with a live car-financing and monthly-ownership calculator that hands its estimate to a test-drive request form | HTML, CSS, JavaScript |
+| [`Islamic-Center`](https://github.com/mohamedalnatsh/Islamic-Center) | Mosque page: prayer times computed in the browser with no API, Qibla bearing and distance, live countdown, Hijri date | HTML, CSS, JavaScript |
+| [`Form`](https://github.com/mohamedalnatsh/Form) | Three-step bilingual registration form with per-step validation, saved draft, local submissions and CSV/JSON export | HTML, CSS, JavaScript |
+| [`E-commerce-Website-Project`](https://github.com/mohamedalnatsh/E-commerce-Website-Project) | Storefront demo: ten pages, local cart and wishlist, search, promo codes, account flow | HTML, CSS, JavaScript |
 | [`portfolio`](https://github.com/mohamedalnatsh/portfolio) | Personal site with an English and Arabic switch and a serverless contact form | HTML, CSS, JS, Cloudflare Workers |
+| [`arabic-foundation-quiz`](https://github.com/mohamedalnatsh/arabic-foundation-quiz) | Arabic grammar quiz, 103 questions, saved progress, works offline | HTML, CSS, JavaScript |
 | [`OptiCore`](https://github.com/mohamedalnatsh/OptiCore) | Studio website: seven pages, bilingual, serverless contact form | HTML, CSS, JS |
-| [`Eyes_Hospital_Bot_Local`](https://github.com/mohamedalnatsh/Eyes_Hospital_Bot_Local) | Dockerized WhatsApp support bot for hospital staff (demo build) | Node.js, whatsapp-web.js, Docker |
+| [`Mafia_Game`](https://github.com/mohamedalnatsh/Mafia_Game) | Pass-and-play Mafia game with 20 roles, installable and offline | HTML, CSS, JavaScript |
 | [`LB_LINK_Security_Auditor`](https://github.com/mohamedalnatsh/LB_LINK_Security_Auditor) | Router auditing and botnet cleanup tools for home routers | Python |
+| [`Eyes_Hospital_Bot_Local`](https://github.com/mohamedalnatsh/Eyes_Hospital_Bot_Local) | Dockerized WhatsApp support bot for hospital staff (demo build) | Node.js, whatsapp-web.js, Docker |
 | [`Fortnite_Update_bot`](https://github.com/mohamedalnatsh/Fortnite_Update_bot) | Telegram alerts for new game builds, on a GitHub Actions cron | Python, GitHub Actions |
-| [`crud-js`](https://github.com/mohamedalnatsh/crud-js) | Product manager with full CRUD in vanilla JavaScript | HTML, CSS, JavaScript |
-| [`E-commerce-Website-Project`](https://github.com/mohamedalnatsh/E-commerce-Website-Project) | Multi-page e-commerce interface | HTML, CSS |
+
+## White-label templates
+
+Sites built to be rebranded and handed to a client: change the name, the colours and the content, keep the engineering.
+
+| Template | Built for | What a client gets |
+| :--- | :--- | :--- |
+| [Daftari / `crud-js`](https://github.com/mohamedalnatsh/crud-js) | Small shops | Offline POS and inventory, reports, backups, installable |
+| [`CarCo-Cars-`](https://github.com/mohamedalnatsh/CarCo-Cars-) | Car dealers | Financing calculator, ownership cost, test-drive requests |
+| [`Islamic-Center`](https://github.com/mohamedalnatsh/Islamic-Center) | Mosques and community centres | Prayer times, Qibla, announcements, no API bills |
+| [`Form`](https://github.com/mohamedalnatsh/Form) | Any sign-up flow | Three-step bilingual registration with validation and exports |
+| [`E-commerce-Website-Project`](https://github.com/mohamedalnatsh/E-commerce-Website-Project) | Small online shops | Ten-page storefront with cart, wishlist and search |
+| [`portfolio`](https://github.com/mohamedalnatsh/portfolio) | Developers and freelancers | Bilingual personal site with a working contact form |
+| [`OptiCore`](https://github.com/mohamedalnatsh/OptiCore) | Studios and agencies | Seven-page bilingual agency site |
+| [`arabic-foundation-quiz`](https://github.com/mohamedalnatsh/arabic-foundation-quiz) | Teachers and tutors | Question bank with reveal, filters and saved progress |
+| [`Sabaho-Caffe`](https://github.com/mohamedalnatsh/Sabaho-Caffe) | Cafes and coffee shops | His own fictional cafe brand, built as a practice project: a cafe site ready to rebrand |
 
 ## GitHub activity
 
@@ -109,3 +131,4 @@ A free study-materials platform for Palestinian Tawjihi students, organised by g
 - Portfolio: [mohamedalnatsh.github.io/portfolio](https://mohamedalnatsh.github.io/portfolio/)
 - GitHub: [@mohamedalnatsh](https://github.com/mohamedalnatsh)
 - Sawaed: [sawaidalkhayri.pages.dev](https://sawaidalkhayri.pages.dev)
+
