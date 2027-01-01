@@ -1,82 +1,111 @@
-# 👋 Hey there, I'm Mohamed AL-Natsha (MSG)
+# Mohamed S. R. Abdalnabi (AL-Natsha)
 
-I am a driven **Front-End Developer**, **Computer Systems & Network Technician**, and **Cybersecurity Enthusiast**. I bridge the gap between building highly responsive, aesthetically outstanding user interfaces and engineering secure, automated network tools. 
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 
-Currently an 11th-grade Scientific Stream student navigating advanced tech workflows and community-level volunteering in challenging environments.
+🌐 [العربية](README.ar.md)
 
----
+Tawjihi student in the scientific stream (class of 2027), front-end developer and volunteer IT technician. I build free study tools for Palestinian students, and look after the systems that run them.
 
-## 🛠️ Core Skills & Expertise
-
-### 💻 Front-End Engineering
-* Core Tech: **HTML5**, **CSS3 / SCSS**, **JavaScript (ES6+)**, **React.js**
-* UI Frameworks: **Bootstrap**, Responsive Web Design, Performance Optimization
-
-### 🔒 Systems, Networks & Cybersecurity
-* **Cybersecurity Focus:** Ethical Hacking, Active Framework Preparation for **OSCP**, Penetration Testing, and Vulnerability Assessment (SQLi).
-* **Network & Systems Administration:** Hardware maintenance, Mikrotik & TP-Link configuration, Router Administration, and Network Diagnostics.
-* **Automation & Scripts:** Building automated scripts and workflows using **Python** and **Node.js** to optimize system/router behaviors.
+✉️ [mohamed.alnatsh@gmail.com](mailto:mohamed.alnatsh@gmail.com) · 🌐 [Portfolio](https://mohamedalnatsh.github.io/portfolio/) · 📚 [Sawaed](https://sawaidalkhayri.pages.dev)
 
 ---
 
-## 🛠️ Languages & Tools
+## Overview
 
-<div style="display: flex; gap: 15px; align-items: center; flex-wrap: wrap;">
-  <img height="35" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5">
-  <img height="35" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3">
-  <img height="35" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript">
-  <img height="35" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React">
-  <img height="35" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-original.svg" alt="Bootstrap">
-  <img height="35" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python">
-  <img height="35" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js">
-  <img height="35" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="Linux">
-  <img height="35" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/figma/figma-original.svg" alt="Figma">
-  <img height="35" src="https://cdn.simpleicons.org/github/FFFFFF" alt="GitHub">
-</div>
+I am a 12th-grade student in the scientific stream in Gaza, preparing for bachelor's studies abroad on a scholarship. Outside school hours I work as a freelance front-end developer, volunteer in IT support and community outreach, and develop **Sawaed**, a free study-materials platform that Palestinian Tawjihi students use every day.
 
----
+One thread runs through all of it: software that reaches students who cannot pay for it, and systems that keep working on a very small budget.
 
-## 📚 Technical Stack Overview
+## Education
 
-| Category | Tools, Frameworks & Concepts |
+| | |
 | :--- | :--- |
-| **Development** | HTML5, CSS3, SCSS, JavaScript, React.js, Bootstrap, CRUD Operations |
-| **Automation & Systems** | Python Scripting, Node.js, Express, Docker Containerization, Ubuntu Server |
-| **Infra & Security** | Penetration Testing, OSCP Methodologies, Reverse Engineering, Mikrotik/TP-Link Routing |
+| **Tawjihi (general secondary certificate)**, scientific stream | expected 2027 |
+| School (as recorded on the certificates) | Al-Mubadarat |
+| Grade 11 average | 94.3% |
+| Next step | bachelor's studies abroad on a scholarship |
 
----
+### Certificates
 
-## 📊 GitHub Activity & Stats
+- **Front-End Development Diploma**, KickLance, 90 hours, 2025
+- **Freelancing and Career Readiness**, KickLance, 2025
+- **Python**, Engineers Syndicate, 2023
+- **HTML and CSS**, Al-Qattan Center, 2022
 
-Showcasing my commitment to continuous learning and contribution:
+## Experience and volunteering
 
-[![Mohamed's GitHub Stats](https://github-readme-stats.vercel.app/api?username=MohamedALNatsh&show_icons=true&theme=radical&hide_border=true&count_private=true)](https://github.com/anuraghazra/github-readme-stats)
+**Freelance front-end developer** · since 02/2025
 
-[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=MohamedALNatsh&layout=compact&theme=radical&hide_border=true)](https://github.com/anuraghazra/github-readme-stats)
+Responsive, bilingual Arabic and English interfaces for clients: landing pages, dashboards and small automation tools, delivered and maintained end to end.
 
-[![GitHub Streak](https://streak-stats.demolab.com/?user=MohamedALNatsh&theme=radical&hide_border=true)](https://git.io/streak-stats)
+**IT Support and Systems Technician (volunteer)** · Ministry of Health · 08/2024 to 02/2025
 
----
+Diagnosed and repaired hardware and network faults across 600+ workstations under tight operational constraints.
 
-## 🚀 Featured Repositories & Projects
+**Community Outreach Coordinator (volunteer)** · UNICEF campaign · 07/2024 to 08/2024
 
-Here's a snapshot of my practical work spanning across multiple tech domains:
+Coordinated outreach that reached 400+ people during a public health campaign.
 
-| Project Name | Domain | Brief Description | Key Tech Stack |
-| :--- | :--- | :--- | :--- |
-| **Eyes_WhatsApp_bot** | `Automation / Backend` | An isolated, Dockerized automated assistant developed for hospital support staff to query workflows and schedules. *(Public Demo Version)* | Node.js, WhatsApp-Web.js, Docker |
-| **Sabaho-Caffe** | `Front-End Engineering` | A sleek, fully responsive premium coffee shop UI platform featuring dynamic layouts and custom menus. | HTML5, SCSS, Responsive UI |
-| **E-commerce-Website-Project** | `Front-End Engineering` | A complete multi-page e-commerce interface built to optimize the user shopping journey. | HTML, CSS, Bootstrap |
-| **CarCo-Cars** | `Front-End Engineering` | Front-end application designed for a specialized automotive dealership showcasing corporate inventory. | HTML5, CSS, Javascript |
-| **crud_js-main** | `Core Javascript` | A light web app demonstrating native CRUD logic implementations and direct memory object mutations. | JavaScript (ES6) |
+## Flagship project: Sawaed (سواعد)
 
----
+A free study-materials platform for Palestinian Tawjihi students, organised by grade, stream, subject and section: books, summaries, e-quizzes, mock and ministry exams, and their solutions.
 
-## 📧 Get In Touch
+- **My role**: developer of the platform, and administrator of its content and its admin team.
+- **Stack**: React with Vite as an installable PWA on Cloudflare Pages, Firebase Auth and Firestore for accounts and content, a Cloudflare Worker for push notifications and support routes.
+- **Search**: a client-side index over roughly 4,757 files, downloaded once and searched on the student's own device, so a search costs the database nothing.
+- **Team**: a multi-role admin panel (super admin, content editors per section, news editor) that the team uses to publish material without touching code.
+- **Site**: [sawaidalkhayri.pages.dev](https://sawaidalkhayri.pages.dev). The repository is private to the team.
 
-I am always open to connecting, collaborating on exciting technical deployments, or discussing international scholarship and educational opportunities.
+## What I work with
 
-* **LinkedIn:** [linkedin.com/in/mohammed-alnatsha](https://www.linkedin.com/in/mohammed-alnatsha)
-* **GitHub:** [@mohamedalnatsha](https://github.com/mohamedalnatsha)
-* **X (Twitter):** [Follow me on X](https://x.com/mohamedalnatsha)
-* **Instagram:** [Follow me on Instagram](https://www.instagram.com/mohamed.alnatsh/)
+| Area | Stack |
+| :--- | :--- |
+| Front end | HTML5, CSS3/SCSS, JavaScript (ES6+), React, Bootstrap, responsive and RTL layout |
+| Back end and data | Node.js, Express, Firebase Auth and Firestore, Cloudflare Workers |
+| Automation and systems | Python, Docker, Ubuntu Server, GitHub Actions |
+| Security | Network auditing and router hardening, from the LB-LINK auditor I wrote; penetration-testing practice towards OSCP |
+| Working style | Figma for layout, accessibility and performance checks before shipping |
+
+## Languages and tools
+
+<p>
+  <img height="32" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5">
+  <img height="32" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3">
+  <img height="32" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript">
+  <img height="32" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React">
+  <img height="32" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-original.svg" alt="Bootstrap">
+  <img height="32" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python">
+  <img height="32" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js">
+  <img height="32" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/firebase/firebase-original.svg" alt="Firebase">
+  <img height="32" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="Linux">
+  <img height="32" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker">
+  <img height="32" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/figma/figma-original.svg" alt="Figma">
+  <img height="32" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" alt="GitHub">
+</p>
+
+## Selected projects
+
+| Project | What it is | Stack |
+| :--- | :--- | :--- |
+| **Sawaed** | Free Tawjihi study-materials platform for Palestinian students (private team repository) | React, Vite PWA, Firebase, Cloudflare |
+| [`Mafia_Game`](https://github.com/mohamedalnatsh/Mafia_Game) | Pass-and-play Mafia game with 20 roles, installable and offline | HTML, CSS, JavaScript |
+| [`portfolio`](https://github.com/mohamedalnatsh/portfolio) | Personal site with an English and Arabic switch and a serverless contact form | HTML, CSS, JS, Cloudflare Workers |
+| [`OptiCore`](https://github.com/mohamedalnatsh/OptiCore) | Studio website: seven pages, bilingual, serverless contact form | HTML, CSS, JS |
+| [`Eyes_Hospital_Bot_Local`](https://github.com/mohamedalnatsh/Eyes_Hospital_Bot_Local) | Dockerized WhatsApp support bot for hospital staff (demo build) | Node.js, whatsapp-web.js, Docker |
+| [`LB_LINK_Security_Auditor`](https://github.com/mohamedalnatsh/LB_LINK_Security_Auditor) | Router auditing and botnet cleanup tools for home routers | Python |
+| [`Fortnite_Update_bot`](https://github.com/mohamedalnatsh/Fortnite_Update_bot) | Telegram alerts for new game builds, on a GitHub Actions cron | Python, GitHub Actions |
+| [`crud-js`](https://github.com/mohamedalnatsh/crud-js) | Product manager with full CRUD in vanilla JavaScript | HTML, CSS, JavaScript |
+| [`E-commerce-Website-Project`](https://github.com/mohamedalnatsh/E-commerce-Website-Project) | Multi-page e-commerce interface | HTML, CSS |
+
+## GitHub activity
+
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=MohamedALNatsh&show_icons=true&theme=radical&hide_border=true)
+
+![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=MohamedALNatsh&layout=compact&theme=radical&hide_border=true)
+
+## Contact
+
+- Email: [mohamed.alnatsh@gmail.com](mailto:mohamed.alnatsh@gmail.com)
+- Portfolio: [mohamedalnatsh.github.io/portfolio](https://mohamedalnatsh.github.io/portfolio/)
+- GitHub: [@mohamedalnatsh](https://github.com/mohamedalnatsh)
+- Sawaed: [sawaidalkhayri.pages.dev](https://sawaidalkhayri.pages.dev)
